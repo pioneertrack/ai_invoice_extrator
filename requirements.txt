@@ -1,0 +1,26 @@
+# AI Invoice Extractor — local-only processing
+# Python 3.11+
+
+# Desktop GUI
+customtkinter>=5.2.2
+
+# PDF extraction
+pymupdf>=1.24.0
+pdfplumber>=0.11.0
+
+# Structured data and CSV
+pydantic>=2.7.0
+pandas>=2.2.0
+
+# Local LLM HTTP client (Ollama on localhost only)
+httpx>=0.27.0
+
+# Local OCR fallback for scanned PDFs (optional; skip if install fails)
+paddleocr>=2.8.0
+paddlepaddle>=2.6.0
+
+# Windows EXE packaging
+pyinstaller>=6.10.0
+
+# Tests
+pytest>=8.2.0

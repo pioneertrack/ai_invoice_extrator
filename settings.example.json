@@ -1,0 +1,10 @@
+{
+  "ollama_url": "http://localhost:11434",
+  "ollama_model": "qwen3:8b",
+  "validation_tolerance": 0.01,
+  "ocr_enabled": true,
+  "min_digital_text_chars": 80,
+  "max_llm_text_chars": 24000,
+  "output_directory": null,
+  "input_directory": null
+}

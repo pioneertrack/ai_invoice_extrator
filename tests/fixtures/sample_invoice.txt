@@ -1,0 +1,13 @@
+INVOICE
+Vendor: ABC Supply
+Invoice Number: INV-1023
+Invoice Date: 2026-09-28
+Currency: USD
+
+Description          Qty    Unit Price    Line Total
+Product A            10     15.00         150.00
+
+Subtotal: 150.00
+Tax: 12.00
+Shipping: 0.00
+Total: 162.00
